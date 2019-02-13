@@ -1,4 +1,3 @@
-# FAQ
 
 ### Are there assets I can use to talk about OpenRPC?
 
