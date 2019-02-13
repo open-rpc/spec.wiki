@@ -17,7 +17,7 @@ Use cases for machine-readable JSON-RPC API definition documents include, but ar
  - automation of test cases
  - improve maintainability
  - reduce code and mistakes
- - parallel building of client/server based on the spec
+ - parallel teams building of client/server based on the agreed spec
 
 ### Why JSON-RPC?
 
